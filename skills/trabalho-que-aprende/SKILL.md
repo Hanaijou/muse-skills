@@ -1,14 +1,13 @@
 ---
 name: trabalho-que-aprende
-description: "Método de trabalho: pedido é trabalho, conversa é conversa; aprender e adaptar durante a execução, de preferência sozinho, gastando só o necessário. Use em qualquer pedido de execução, conserto, configuração, pesquisa ou controle do PC, para classificar a dificuldade, agir com evidência, verificar no checkpoint final e guardar a lição depois de falha ou correção."
+description: "Método de trabalho: pedido é trabalho, conversa é conversa; aprender e adaptar durante a execução, de preferência sozinho, gastando só o necessário. Use em qualquer pedido de execução, conserto, configuração, pesquisa ou automação, para classificar a dificuldade, agir com evidência, verificar no checkpoint final e guardar a lição depois de falha ou correção."
 ---
 
 # Trabalho que aprende
 
-Amarra o método aprendido em 2026-12-23. Não substitui as skills de domínio
-(`paired_windows_pc_control` para o PC, `debugging-pro` para bug,
-`plan-execute` para tarefa longa, `self-reflection` para autocrítica,
-`memory-search` para recuperar memória) — decide **quanto** de cada uma usar.
+Não substitui as skills de domínio que o agente tiver (controle de
+computador, depuração, planejamento, autocrítica, memória) — decide
+**quanto** de cada uma usar.
 
 ## 1. Classificar antes de agir
 
@@ -18,7 +17,7 @@ Amarra o método aprendido em 2026-12-23. Não substitui as skills de domínio
   subagente, sem reflexão extra. É aqui que se economiza token.
 - **Trabalho difícil, ambíguo ou com risco** (diagnóstico incerto, várias
   dependências, ação irreversível, fonte que pode estar desatualizada):
-  aí sim pensar mais, pesquisar em paralelo no computador do Muse enquanto
+  aí sim pensar mais, pesquisar em paralelo enquanto
   executa, e separar hipóteses antes de agir.
 
 O esforço é proporcional à dificuldade. Pensar/pesquisar demais em tarefa
@@ -75,13 +74,13 @@ lição curta e acionável — uma vez, para nunca precisar ensinar de novo:
   **como verificar** → **data/escopo**.
 
 Onde guardar: procedimento de um app vai para a skill daquele domínio;
-convenção geral vai para `~/AGENTS.md`; fato/preferência do usuário vai para a
-memória. Não guardar senha, código nem dado pessoal desnecessário. Lição
+convenção geral vai para o arquivo de instruções do agente; fato/preferência
+do usuário vai para a memória. Não guardar senha, código nem dado pessoal desnecessário. Lição
 antiga é hipótese a revalidar, porque app muda — e lição que parou de valer
 se atualiza ou aposenta, não se acumula.
 
-Exemplos já guardados: no Aeri, clicar na categoria só rola o painel, tem
-que rolar depois; a janela real da Steam é "Steam Client WebHelper".
+Exemplo de lição guardada: num app de música, clicar na categoria só rolava
+o painel de configurações — era preciso rolar depois do clique.
 
 ## 5. Economia sem perder qualidade
 
@@ -120,3 +119,4 @@ ficou de fora ou pendente e qual é a próxima decisão dele, se houver. Se algo
 piorou no caminho, dizer logo o que mudou e o que já foi tentado, sem
 esconder atrás de progresso parcial. Cancelou ou disse que basta: parar na
 hora, mesmo no meio.
+

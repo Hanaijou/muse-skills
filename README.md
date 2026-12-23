@@ -25,3 +25,9 @@ Copie a pasta da skill desejada para o diretório de skills do seu agente, ou le
 ## Licença
 
 [MIT](LICENSE)
+
+---
+
+## English summary
+
+Personal skills for [Muse](https://muse.ai) to learn by working: execution, verification and continuous-learning methods, written from real use. Each skill is a plain text `SKILL.md` — no scripts, no executable code. See [trabalho-que-aprende](skills/trabalho-que-aprende/) for an English summary of the first skill, and [CONTRIBUTING.md](CONTRIBUTING.md) if you want to send a pull request.
