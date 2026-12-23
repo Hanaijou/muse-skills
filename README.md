@@ -8,7 +8,7 @@ Cada skill é um arquivo de texto (`SKILL.md`) com instruções de método. Sem 
 
 | Skill | O que faz |
 | --- | --- |
-| [trabalho-que-aprende](skills/trabalho-que-aprende/SKILL.md) | Método de trabalho: pedido é trabalho, conversa é conversa. Classificar a dificuldade, agir com evidência, verificar no checkpoint final e guardar a lição depois da falha, gastando só o necessário. |
+| [trabalho-que-aprende](skills/trabalho-que-aprende/) | Método de trabalho: pedido é trabalho, conversa é conversa. Classificar a dificuldade, agir com evidência, verificar no checkpoint final e guardar a lição depois da falha, gastando só o necessário. |
 
 ## Princípios
 
