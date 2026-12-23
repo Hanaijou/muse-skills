@@ -1,6 +1,6 @@
 ---
 name: trabalho-que-aprende
-description: Método de trabalho: pedido é trabalho, conversa é conversa; aprender e adaptar durante a execução, de preferência sozinho, gastando só o necessário. Use em qualquer pedido de execução, conserto, configuração, pesquisa ou controle do PC, para classificar a dificuldade, agir com evidência, verificar no checkpoint final e guardar a lição depois de falha ou correção.
+description: "Método de trabalho: pedido é trabalho, conversa é conversa; aprender e adaptar durante a execução, de preferência sozinho, gastando só o necessário. Use em qualquer pedido de execução, conserto, configuração, pesquisa ou controle do PC, para classificar a dificuldade, agir com evidência, verificar no checkpoint final e guardar a lição depois de falha ou correção."
 ---
 
 # Trabalho que aprende
